@@ -1,0 +1,14 @@
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.AssemblyInfoInputs.cache
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.AssemblyInfo.cs
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.csproj.CoreCompileInputs.cache
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\bin\Debug\net8.0\SmartATM-ConsoleApplication.exe
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\bin\Debug\net8.0\SmartATM-ConsoleApplication.deps.json
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\bin\Debug\net8.0\SmartATM-ConsoleApplication.runtimeconfig.json
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\bin\Debug\net8.0\SmartATM-ConsoleApplication.dll
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\bin\Debug\net8.0\SmartATM-ConsoleApplication.pdb
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.dll
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\refint\SmartATM-ConsoleApplication.dll
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.pdb
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\SmartATM-ConsoleApplication.genruntimeconfig.cache
+C:\Users\ANYTHING\RiderProjects\SmartATM-ConsoleApplication\obj\Debug\net8.0\ref\SmartATM-ConsoleApplication.dll

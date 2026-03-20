@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SmartATM-ConsoleApplication/1.0.0": {
+        "runtime": {
+          "SmartATM-ConsoleApplication.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartATM-ConsoleApplication/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
